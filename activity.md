@@ -1,6 +1,6 @@
 # Activity totals
 
-Period: 2025-12-06 to 2026-12-06 UTC. Last successful refresh: 2026-12-06T14:24:23Z.
+Period: 2025-12-07 to 2026-12-07 UTC. Last successful refresh: 2026-12-07T16:58:33Z.
 
 | Metric | Count |
 |---|---:|
